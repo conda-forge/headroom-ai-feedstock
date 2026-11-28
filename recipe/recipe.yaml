@@ -59,7 +59,7 @@ requirements:
     - truststore >=0.10.0
     - hf-xet >=1.6.0
     - filelock >=4.2.1
-    - ast-grep-cli >=0.30.0,!=0.44.1
+    - ast-grep >=0.30.0,!=0.44.1
 tests:
   - python:
       imports:

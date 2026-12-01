@@ -13,7 +13,7 @@ source:
   sha256: 98702fcc5dae57592d71166aed035b2269e1875863febfca8a2a1fae8bae8e9d
 
 build:
-  number: 0
+  number: 1
   skip:
     # litellm pulls the compiled fastuuid, which ships py311+ on macOS while
     # linux gets py310 too. 

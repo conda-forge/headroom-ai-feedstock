@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: 0.45.0
+  version: "0.46.0"
 
 package:
   name: headroom-ai
@@ -10,10 +10,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/h/headroom-ai/headroom_ai-${{ version }}.tar.gz
-  sha256: 98702fcc5dae57592d71166aed035b2269e1875863febfca8a2a1fae8bae8e9d
+  sha256: d97e729ca2f0ca614b661daa81c20d46a8a2521ad16539af944581ab240405b6
 
 build:
-  number: 1
+  number: 0
   skip:
     # litellm pulls the compiled fastuuid, which ships py311+ on macOS while
     # linux gets py310 too. 
